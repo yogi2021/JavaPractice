@@ -1,5 +1,6 @@
 package JavaPractice;
 
+//Write a Java program to print the multiplication table of 5 from 1 to 10, but skip the multiplication of 5 × 5.
 public class MultiplicationTable {
    public static void main(String[] args) {
 	   int num =5;
