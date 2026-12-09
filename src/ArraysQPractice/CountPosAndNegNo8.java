@@ -15,7 +15,7 @@ public class CountPosAndNegNo8 {
 		}
 	}
 	
-	System.out.println("Negative Number"+countNegative);
-	System.out.println("Positive Number" + countPositive);
+	System.out.println("Negative Number: "+countNegative);
+	System.out.println("Positive Number: " + countPositive);
 }
 }
