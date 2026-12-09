@@ -16,7 +16,8 @@ public class CountVowels1 {
 //    		System.out.println(original);
     		
 
-    		if(original =='A' || original == 'a' || original=='E' || original == 'e'|| original=='I' || original == 'i'|| original=='O' || original == 'o' || original=='U' || original == 'u') {
+    		if(original =='A' || original == 'a' || original=='E' || original == 'e'|| 
+    				original=='I' || original == 'i'|| original=='O' || original == 'o' || original=='U' || original == 'u') {
     			count++;
     		}
     		
